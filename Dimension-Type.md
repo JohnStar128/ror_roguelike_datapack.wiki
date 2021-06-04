@@ -33,7 +33,7 @@ Dimension types are essentially rules for how a dimension behaves. For example, 
 `fixed_time` - Set the time the dimension should always stay at.\
 `ambient_light` - Controls the passive light of a dimension.\
 `logical_height` - Used with chorus fruit and nether portals, controls the maximum height chorus fruit can grow and nether portals can teleport you to.\
-`infiniburn` - The block tag in the datapack to control what blocks can always be on fire. Tags located in data/\<namespace>/tags/blocks\
+`infiniburn` - The [Block Tag](https://github.com/JohnStar128/ror_roguelike_datapack/wiki/Tags) in the datapack to control what blocks can always be on fire. Tags located in data/\<namespace>/tags/blocks\
 `effects` - Controls things like clouds or the sky effect in The End.\
 `height` - Max build limit for the dimension.\
 `min_y` - Minimum build height.\
