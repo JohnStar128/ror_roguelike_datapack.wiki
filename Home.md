@@ -1,0 +1,1 @@
+Instructions for writing the datapack that made the README massive!
